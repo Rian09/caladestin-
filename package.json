@@ -1,0 +1,14 @@
+{
+  "name": "bot-whatsapp-pengaduan-yonif-953",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Portal Pengaduan dan Aspirasi Masyarakat Yonif TP 953/Harimau Rawa",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.7.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
